@@ -3,7 +3,6 @@
 ## 👩‍💻 Student Details
 **Name:** Bhavya Ullas  
 **Course Outcome:** CO2 - Apply Coding Practices and Version Control using Git  
-**Date:** August 6, 2025  
 
 ---
 
